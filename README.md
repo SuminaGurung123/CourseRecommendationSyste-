@@ -3,9 +3,9 @@ Course Recommendation System :
 A simple Python and Php -based course recommendation system that suggests courses to users based on their interests. The system uses content-based filtering to match the user’s input with a list of available courses and recommends the most relevant ones.
 
 Features:
-Uses content-based filtering
-Beginner-friendly
-Includes a simple HTML/CSS frontend to display recommendations
+Uses content-based filtering,
+Beginner-friendly,
+Includes a simple HTML/CSS frontend to display recommendations.
 
 How It Works:
 User selects their interests or enters keywords.
