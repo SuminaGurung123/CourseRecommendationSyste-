@@ -1,0 +1,74 @@
+
+/* Styles for Contact Us Form */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,rgb(223, 232, 236));
+    margin: 0;
+    padding: 0;
+    
+}
+
+h2{
+    text-align: center;
+    color:white;
+    background-color:#004687 ;
+}
+
+form {
+
+    margin: 0 auto;
+    background:white;
+    padding: 75px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px white;
+    margin-top:30px;
+    width:300px;
+    height:250px;
+
+
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    color: black;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+    
+
+button {
+    
+    color: linear-gradient(135deg,#004687);
+    padding: 10px 15px;
+    border: none;
+    border-radius: px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    
+button:hover {
+    background-color: #004687;
+}
+
+.container{
+        background-color:#004687;
+        padding: 20px;
+        width: 100vw;
+        text-align: center;
+        height:5vw;
+        display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    height: 50px;           /* or any fixed height */
+    border: 1px solid #ccc;
+}

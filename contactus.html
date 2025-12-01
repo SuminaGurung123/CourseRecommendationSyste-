@@ -1,0 +1,32 @@
+
+
+
+<!DOCTYPE html>
+<div lang="en">
+<head>
+    <link rel="stylesheet" href="contactus.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Contact Us</title>
+</head>
+<body>
+    <div class="container">
+    <h2>Contact Us<br>
+    Stay In Touch With Us.</h2></div>
+    <form action="contactus.php" method="POST"> <!-- Action can be adjusted based on backend -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your name ">
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="abc@email.com" required>
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required placeholder="Enter your query here"></textarea>
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+

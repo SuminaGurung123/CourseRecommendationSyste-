@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COURSE RECOMMERDER </title>
+  <link rel="stylesheet" href="learnregister.css">
+</head>
+<body>
+  <div class="container">
+    <div class="title">Registration form</div>
+    <div class="content">
+      <form action="learnregister.php" method="POST">
+        <div class="user-details">
+          <!-- Input for Full Name -->
+          
+          <!-- Input for Username -->
+          <div class="input-box">
+            <span class="details">Username</span>
+            <input type="text" name="name" placeholder="Enter your username" required>
+          </div>
+          <!-- Input for Email -->
+          <div class="input-box">
+            <span class="details">Email</span>
+            <input type="email" name="email" placeholder="Enter your email" required>
+          </div>
+          <!-- Input for Phone Number -->
+          <div class="input-box">
+            <span class="details">Phone Number</span>
+            <input type="number"  name="number" placeholder="Enter your number" required>
+          </div>
+          <!-- Input for Password -->
+          <div class="input-box">
+            <span class="details">Password</span>
+            <input type="text"  name="password" placeholder="Enter your password" required>
+          </div>
+          <!-- Input for Confirm Password -->
+          <div class="input-box">
+            <span class="details">Confirm Password</span>
+            <input type="text" name="cpassword" placeholder="Confirm your password" required>
+          </div>
+        </div><br><br>
+        <div class="gender-details">
+          <!-- Radio buttons for gender selection -->
+           <span>Gender</span><br>
+          <input type="checkbox" id="male" name="gender" value="Male">
+          <label for="male">Male</label><br>
+          
+          <input type="checkbox" id="female" name="gender" value="Female">
+          <label for="female">Female</label><br>
+          
+          <input type="checkbox" id="other" name="gender" value="Other">
+          <label for="other">Other</label>
+         
+        </div>
+
+        <a href="learn.html">
+            <button>Submit</button>
+        </a>
+      
+        <!-- Submit button -->
+        <!-- <div class="button">
+          <input type="submit" >
+        </div> -->
+      </form>
+    </div>
+  </div>
+</body>
+<!-- <script>
+  document.getElementById('registerLink').addEventListener('click', function() {
+    window.location.href = 'learn.html'; 
+  });
+</script> -->
+</html>

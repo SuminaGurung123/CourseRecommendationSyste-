@@ -1,0 +1,51 @@
+body {
+    background: linear-gradient(135deg, #fbfdff,rgb(0, 0, 0));
+
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.c {
+    background-color: #414340; 
+    padding: 100px;
+    border-radius: 100px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.details {
+    display: block;
+    margin-bottom: 5px;
+    color: #ffffff; 
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background: linear-gradient(135deg, #fbfdff,rgb(144, 140, 140));
+
+   color: #0c0c0c;
+    margin-bottom: 10px;
+}
+
+.button {
+    text-align: center;
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg, #fbfdff,rgb(189, 180, 180));
+
+    color: #515050;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}

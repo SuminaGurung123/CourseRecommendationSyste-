@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Recommendation</title>
+</head>
+<style>
+    body {
+        background: linear-gradient(135deg,rgb(223, 232, 236));
+              
+      font-family: sans-serif;
+       margin: 20px;
+          }
+    label {
+              display: block;
+              margin-bottom: 5px;
+          }
+          input[type="radio"], input[type="checkbox"] {
+              margin-right: 5px;
+          }
+      
+          .textarea-large {
+              width: 80%;
+              height: 100px;
+              margin-bottom: 10px;
+          }
+
+          .button input{
+    width: 100px;
+    height: 40px;
+  }
+
+          form .button input:hover {
+          
+             
+  background: linear-gradient(-135deg, #5783db);
+  color: rgb(0, 0, 0);
+              border: none;
+              cursor: pointer;
+}
+      </style>
+
+
+<body>
+    <h2>Find the Best Course for You</h2><hr>
+    <form action="testformentry.php" method="post">
+        <label>What type of course are you looking for?</label><br>
+        <select name="category">
+            <option value="Web Development" >Web Development</option>
+            <option value="Data Science" >Data Science</option>
+            <option value="AI" >AI & Machine Learning</option>
+            <option value="Design" >Graphic Design</option>
+            <option value="Cybersecurity" >Cybersecurity</option>
+            <option value="Cloud Computing" >Cloud Computing</option>
+            <option value="DevOps" >DevOps</option>
+            <option value="UI/UX Design" >UI/UX Design</option> 
+            <option value="Mobile App Development" >Mobile App Development</option> 
+            <option value="Blockchain" >Blockchain</option> 
+            <option value="Software Testing" >Software Testing</option>
+            <option value="Networking" >Networking</option> 
+        </select> <br><br>
+
+        <label> What is your experience level?</label><br>
+        <select name="level">
+            <option value="Beginner" >Beginner</option>
+            <option value="Intermediate"  >Intermediate</option>
+            <option value="Advanced"  >Advanced</option>
+        </select><br><br>
+
+        <label> What course duration do you prefer?</label><br>
+        <select name="duration">
+            <option value="Short"  >Less than 5 hours</option>
+            <option value="Medium"  >5-20 hours</option>
+            <option value="Long"  >20+ hours</option>
+        </select><br><br>
+
+        <label>What programming language do you perfer?</label><br>
+        <select name="language">
+            <option value="Python">Python</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="PHP">PHP</option>
+            <option value="Java">Java</option>
+            <option value="C++">C++</option>
+            <option value="Swift">Swift</option>
+            <option value="Go">Go</option>
+            <option value="C">C</option>
+            <option value="ruby">Ruby</option>
+        </select><br><br>
+
+        <label>How do you prefer to learn?</label><br>
+        <select name="learning_style">  
+          <option value="hands-on">Hands-on projects</option>
+          <option value="online_courses">Online courses</option>
+          <option value="documentation">Reading documentation</option>
+          <option value="collaboration">Collaborating with others</option>
+      </select><br><br>
+        
+
+        <label>What are your expectations for this course?</label>
+        <select name="expectation">
+          <option value="Build a strong foundation in IT concepts">Build a strong foundation in IT concepts </option> <br>
+          <option value="Gain pratical skills"> Gain pratical skills</option> <br>
+          <option value="Advance in my current career">Advance in my current career</option><br>
+        </select><br><br>
+
+
+        <label for="excitement">What excites you most about technology right now?</label>
+        <textarea id="excitement" name="excitement" class="textarea-large"></textarea><br><br>
+
+        <label for="problems">What kind of problems do you enjoy solving, or would you like to solve with technology?</label>
+        <textarea id="problems" name="problems" class="textarea-large"></textarea><br><br>
+
+        <label for="project">Imagine you could build any tech project you want. What would it be, and what technologies would you need to learn to make it happen?</label>
+        <textarea id="project" name="project" class="textarea-large"></textarea><br><br>
+
+        
+
+        <label for="career_goals">What are your career goals in the tech industry?</label>
+        <textarea id="career_goals" name="goal" class="textarea-large"></textarea><br><br>
+
+        <div class="button">
+            <input type="submit" >
+          </div>
+       
+    </form>
+</body>
+</html>
